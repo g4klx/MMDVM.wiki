@@ -32,7 +32,7 @@ Read the BUILD.txt and add the required lib references to platform.txt  with you
 
 `nano ~/.arduino15/packages/arduino/hardware/sam/1.6.12/platform.txt`
 
-(Replace version string with you current one)
+(Replace version string with your current one)
 
 Check the `Config.h` as usual for the required settings.
 Now you are ready to compile the MMDVM on your headless:
